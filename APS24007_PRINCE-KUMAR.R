@@ -87,3 +87,4 @@ plot(x, z,
      main = "Simple Scatter Plot",
      xlab = "X Values",
      ylab = "Y Values")
+
